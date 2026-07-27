@@ -1,5 +1,7 @@
 # Agentic AI Operations OS
 
+[![CI (mock mode)](https://github.com/ericbagnes/agentic-ops-os/actions/workflows/ci.yml/badge.svg)](https://github.com/ericbagnes/agentic-ops-os/actions/workflows/ci.yml)
+
 A self-contained, working demo of an agentic operations pipeline — built as a portfolio case study, not a toy description of one. It runs end-to-end against synthetic data (no real customer info, safe to publish alongside the write-up) and follows the same WAT framework (Workflows, Agents, Tools) as this workspace's other projects — see `CLAUDE.md`.
 
 ## The narrative this build proves out
