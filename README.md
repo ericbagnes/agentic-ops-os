@@ -79,3 +79,9 @@ Every mock piece here is a stand-in for a real integration — this is what turn
 ## Related
 
 [[SETUP]] · [[intake_and_triage]] · [[knowledge_base]] · [[evaluations]] · [[analytics_dashboard]]
+
+## Public portfolio and verification
+
+See the [plain-English systems portfolio](https://github.com/ericbagnes/ai-systems-portfolio) for capabilities, implementation excerpts and limitations. A fresh December 13, 2026 mock run processed 20 synthetic messages: 12 pending approval and 8 marked resolved in the local database. No customer messages were delivered. Mock category accuracy was 80% across 10 cases; all-field exact match was 30%. The three mock response checks use a length heuristic and are not evidence of model quality. See the [verification record](https://github.com/ericbagnes/ai-systems-portfolio/blob/main/docs/verification.md).
+
+Install the local publication guards with `python3 tools/secret_guard.py install`; see [SECURITY.md](SECURITY.md).

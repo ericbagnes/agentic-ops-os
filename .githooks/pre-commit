@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+guard_root=$(git rev-parse --show-toplevel)
+guard_python=python3
+if [ -x "$guard_root/.venv/bin/python" ]; then guard_python="$guard_root/.venv/bin/python"; fi
+exec "$guard_python" "$guard_root/tools/secret_guard.py" staged

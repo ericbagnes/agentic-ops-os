@@ -1,0 +1,23 @@
+name: Secret guard
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,12 * * *'
+permissions:
+  contents: read
+jobs:
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout complete history
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan credential paths and history with checksum-pinned Gitleaks
+        run: python3 tools/secret_guard.py history
+      - name: Verify blocking and redaction with synthetic cases
+        run: python3 tests/test_secret_guard.py

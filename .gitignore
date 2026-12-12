@@ -6,3 +6,19 @@ data/ops.db
 data/audit_log.jsonl
 data/eval_report.json
 .DS_Store
+data/dashboard.html
+
+# Private state and credentials stay local
+.env
+.env.*
+!.env.example
+secrets/
+.state/
+.tmp/
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.p12
+*.pfx
